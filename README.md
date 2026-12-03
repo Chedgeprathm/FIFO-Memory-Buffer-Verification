@@ -1,6 +1,6 @@
 # FIFO
 This repository contains the RTL code and testbench code of both syncronous and asyncronous FIFO buffers. 
-They are written and verified in SystemVerilog, the testbench is a "pure SystemVerilog Testbench with classes" so with the classical TB components (Generator, Driver...).
+They are written and verified in SystemVerilog, the testbench is a "pure SystemVerilog Testbench with classes" so with the classical TB components (Generator, Driver).
 
 ---
 
