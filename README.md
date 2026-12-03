@@ -48,3 +48,15 @@ In this configuration reading the memory is combinatorial, that means that the d
 
 In this configuration reading the memory is syncronous, that means that the data read will appear to the output port `rd_data_o` the clock cycle after `read_i` is asserted. 
 
+
+
+---
+
+## Author
+
+**Prathmesh Chedge**
+
+GitHub: [Chedgeprathm](https://github.com/Chedgeprathm)
+
+---
+
