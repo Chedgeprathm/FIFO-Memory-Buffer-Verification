@@ -1,10 +1,7 @@
-
 // ------------------------------------------------------------------------------------
 // ------------------------------------------------------------------------------------
 // FILE NAME : sync_FIFO_buffer.sv
 // ------------------------------------------------------------------------------------
-// RELEASE HISTORY
-// VERSION : 1.0 
 // DESCRIPTION : This is a parametrizable syncronous FIFO buffer, it is implemented as 
 //               a circular queue using two pointers for read and write operation. 
 //               It is composed by two parts: the controller and the memory.
